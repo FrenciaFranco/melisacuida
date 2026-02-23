@@ -465,7 +465,7 @@ export function MelisaLandingPage() {
       <header className="sticky top-0 z-40 border-b border-border/70 bg-background/70 backdrop-blur">
         <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-4 sm:px-6">
           <p className="text-lg font-semibold tracking-wide" style={{ fontFamily: "var(--font-title)" }}>
-            Melisa Cuida
+            Melisa Frencia
           </p>
 
           <nav className="hidden items-center gap-5 text-sm md:flex">

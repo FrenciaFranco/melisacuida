@@ -1,19 +1,4 @@
 import type { Config } from "tailwindcss"
-import flattenColorPalette from "tailwindcss/lib/util/flattenColorPalette"
-
-type TailwindPluginApi = {
-  addBase: (base: Record<string, Record<string, string>>) => void
-  theme: (path: string) => unknown
-}
-
-function addVariablesForColors({ addBase, theme }: TailwindPluginApi) {
-  const allColors = flattenColorPalette(theme("colors") as Record<string, string>)
-  const newVars = Object.fromEntries(Object.entries(allColors).map(([key, val]) => [`--${key}`, String(val)]))
-
-  addBase({
-    ":root": newVars
-  })
-}
 
 const config: Config = {
   darkMode: ["class"],
@@ -71,7 +56,7 @@ const config: Config = {
       }
     }
   },
-  plugins: [addVariablesForColors]
+  plugins: []
 }
 
 export default config
