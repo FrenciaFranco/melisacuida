@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 42 36% 96%;
+  --foreground: 22 21% 14%;
+  --muted: 39 30% 90%;
+  --muted-foreground: 24 12% 36%;
+  --primary: 26 74% 45%;
+  --primary-foreground: 36 100% 97%;
+  --border: 31 24% 80%;
+  --input: 31 24% 80%;
+  --ring: 24 66% 42%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+body {
+  min-height: 100vh;
+}
